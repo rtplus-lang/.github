@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://githubusercontent.com" alt="RT+ Logo" width="260" />
+  <img src="https://rtplus.dev/logo/rtplus-claro.svg" alt="RT+ Logo" width="260" />
 
   <h3>Statically typed, functional web language compiling directly to WebAssembly 3.0 (WasmGC)</h3>
 
