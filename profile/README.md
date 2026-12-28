@@ -29,7 +29,8 @@
 
 | Repository | Description |
 | :--- | :--- |
-| **[rtplus-lang/rtplus](https://github.com)** | Core compiler, standard library, CLI toolchain, LSP, and documentation. |
+| **[rtplus-lang/rtplus](https://github.com/rtplus-lang/rtplus)** | Core compiler, standard library, CLI toolchain, LSP, and documentation. |
+| **[rtplus-lang/rtplus-web](https://github.com/rtplus-lang/rtplus-web)** | Official website (`rtplus.dev`), built 100% in RT+ and compiled to WebAssembly. |
 
 ---
 
