@@ -16,7 +16,7 @@
 
 ### What is RT+?
 
-**RT+** (*Rufus & Tito Improved*) is a statically typed, functional programming language designed for building reliable business web applications.
+**RT+** is a statically typed, functional programming language designed for building reliable business web applications.
 
 * **WebAssembly-first:** Compiles to compact WasmGC binaries (with linear-memory Wasm and Component Model / WIT support).
 * **Zero-dependency Rust compiler:** Includes the compiler, dev server with live reload, test runner, formatter, prerenderer, and LSP in a single toolchain.
